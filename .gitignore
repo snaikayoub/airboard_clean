@@ -1,0 +1,36 @@
+# ======================
+# FRONTEND (React / Vite)
+# ======================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# ======================
+# BACKEND (Python)
+# ======================
+backend/__pycache__/
+backend/*.pyc
+
+# ⚠️ Données locales (GP2, fichiers météo, etc.)
+backend/data/
+
+# ======================
+# ENV / SECRETS
+# ======================
+.env
+.env.*
+*.env
+
+# ======================
+# LOGS
+# ======================
+*.log
+
+# ======================
+# IDE / OS
+# ======================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

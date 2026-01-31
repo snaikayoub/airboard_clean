@@ -1,0 +1,60 @@
+.gp2-marker-wrapper {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  pointer-events: none;
+}
+
+/* Cœur rouge */
+.gp2-core {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: #dc2626; /* rouge */
+  border-radius: 50%;
+  top: 13px;
+  left: 13px;
+  z-index: 3;
+  box-shadow: 0 0 10px rgba(220, 38, 38, 1);
+}
+
+/* Pulse */
+.gp2-pulse {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: rgba(220, 38, 38, 0.35);
+  border-radius: 50%;
+  top: 0;
+  left: 0;
+  animation: gp2-pulse 1.8s ease-out infinite;
+  z-index: 1;
+}
+
+/* Étiquette */
+.gp2-label {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(220, 38, 38, 0.95);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 6px;
+  white-space: nowrap;
+  z-index: 4;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+}
+
+@keyframes gp2-pulse {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
